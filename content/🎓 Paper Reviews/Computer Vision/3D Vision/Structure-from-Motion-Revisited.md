@@ -21,7 +21,7 @@ Structure-from-Motion (SfM)은 여러 장의 2D 이미지로부터 카메라의 
 
 ## 2. Incremental SfM Pipeline
 
-![Incemental SfM Pipeline](🎓 Paper Reviews/Computer Vision/3D Vision/images/001.png)
+![Incemental SfM Pipeline](🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/001.png)
 1. **Correspondence Search** — 이미지 간 특징점을 추출하고 매칭한 후 기하학적으로 검증한다.
 2. **Initialization** — 적합한 이미지 쌍으로 초기 카메라 Pose와 3D 구조를 추정한다.
 3. **Image Registration** — 기존 3D Point와 새로운 이미지의 2D 특징점 사이의 대응 관계를 이용해 카메라 Pose를 추정한다.
@@ -34,7 +34,7 @@ Structure-from-Motion (SfM)은 여러 장의 2D 이미지로부터 카메라의 
 
 ### 3.1. Scene Graph Augmentation
 
-<img src="🎓 Paper Reviews/Computer Vision/3D Vision/images/002.png" width=70%>\
+<img src="🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/002.png" width=70%>\
 **Problem.** 특징점이 많이 매칭된 이미지 쌍이라도 3D 복원에 적합하지 않을 수 있다. 예를 들어 카메라가 제자리에서 회전한 경우 충분한 시차가 존재하지 않아 깊이를 추정하기 어렵다.
 
 **Method.** Fundamental Matrix, Essential Matrix, Homography 등의 기하학적 모델과 삼각측량 각도를 활용하여 이미지 쌍의 관계를 일반적인 3D 장면, 평면 장면, 순수 회전 등으로 분류한다. 워터마크나 테두리 때문에 잘못 연결된 이미지 쌍도 검출한다. 이러한 정보를 Scene Graph에 저장하고 초기 이미지 선택 및 삼각측량에 활용한다.
@@ -46,7 +46,7 @@ Structure-from-Motion (SfM)은 여러 장의 2D 이미지로부터 카메라의 
 
 **Problem.** 기존에는 복원된 3D Point와 대응되는 특징점이 많은 이미지를 우선적으로 등록했다. 그러나 특징점이 이미지의 특정 영역에 집중되어 있다면 카메라 Pose 추정이 불안정할 수 있다.
 
-<img src="🎓 Paper Reviews/Computer Vision/3D Vision/images/003.png" width=70%>\
+<img src="🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/003.png" width=70%>\
 **Method.** Multi-resolution Pyramid를 이용하여 이미지를 여러 해상도의 격자로 분할하고 특징점이 존재하는 격자의 수를 평가한다. 특징점의 개수와 공간적 분포를 함께 고려한 점수를 계산하여 다음에 등록할 이미지를 선택한다.
 
 score는 다음과 같이 계산한다.
