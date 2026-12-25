@@ -46,7 +46,7 @@ flowchart TD
     E --> K["Optimized Gaussian Scene"]
     K --> L["Real-time Novel View Synthesis"]
 ```
-![pipeline](🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/006.png)
+![pipeline](🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/006.png)
 
 학습은 다음과 같은 과정으로 진행된다.
 
@@ -477,7 +477,7 @@ $M_i$는 유효하게 관측된 횟수이다. 논문에서는 평균 Gradient �
 \
 \
 \
-![](🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/007.png)
+![](🎓%20Paper%20Reviews/Computer%20Vision/3D%20Vision/images/007.png)
 ### 3.4 Clone
 
 작은 Gaussian의 Position Gradient가 크면, 기존 Gaussian을 이동시키는 것만으로는 현재 영역과 새롭게 표현해야 할 영역을 모두 표현하기 어려울 수 있다.
