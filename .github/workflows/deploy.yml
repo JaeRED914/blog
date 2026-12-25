@@ -40,22 +40,6 @@ jobs:
       - name: Build Quartz
         run: npx quartz build
 
-      - name: Inspect rendered review and folder
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          for p in Path("public").rglob("*.html"):
-              if "paper-reviews/computer-vision/3d-vision" in str(p):
-                  s = p.read_text()
-                  print("PAGE", p)
-                  print("IMAGES", re.findall(r'<img[^>]*>', s))
-                  print("LIST", re.findall(r'<div class="page-listing".*?</ul>', s))
-          for p in Path("public").rglob("*.png"):
-              if "paper-reviews/computer-vision/3d-vision" in str(p):
-                  print("ASSET", p)
-          PY
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
