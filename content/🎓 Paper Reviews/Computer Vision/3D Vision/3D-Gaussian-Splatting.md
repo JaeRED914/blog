@@ -2,9 +2,9 @@
 title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering (3DGS)"
 description: "3D Gaussian을 이용한 명시적 Radiance Field 표현, Adaptive Density Control, Differentiable Rasterizer에 대한 논문 리뷰"
 tags:
-  - PaperReview
-  - 3DVision
-  - 3DReconstruction
+  - Paper-Review
+  - 3D-Vision
+  - 3D-Reconstruction
   - GaussianSplatting
   - ComputerGraphics
 draft: false
