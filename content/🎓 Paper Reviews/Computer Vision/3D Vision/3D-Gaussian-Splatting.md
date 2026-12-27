@@ -1,5 +1,5 @@
 ---
-title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering (3DGS)"
+title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering (3DGS) [SIGGRAPH 2023]"
 description: "3D Gaussian을 이용한 명시적 Radiance Field 표현, Adaptive Density Control, Differentiable Rasterizer에 대한 논문 리뷰"
 tags:
   - Paper-Review

@@ -1,5 +1,5 @@
 ---
-title: "DUSt3R: Geometric 3D Vision Made Easy"
+title: "DUSt3R: Geometric 3D Vision Made Easy (CVPR 2024)"
 tags:
   - Paper-Review
   - 3D-Vision
